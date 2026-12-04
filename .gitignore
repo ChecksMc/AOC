@@ -68,3 +68,8 @@ Testing/
 .cache/
 
 */input*.txt
+
+
+[0-9]*_[0-9]*
+
+!*.cpp
